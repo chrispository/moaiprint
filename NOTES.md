@@ -1,0 +1,15 @@
+# Self-watering Moai planter
+
+Open [basket-in-reservoir.forge.js](./basket-in-reservoir.forge.js) for the assembled model. Use [main.forge.js](./main.forge.js) to export individual pieces through **Show part**.
+
+The reservoir rim measures 8.25 × 7.43 in by default, with a 3 mm thick lip (0.72 mm 45° chamfer on its top outer edge) and a body 6.0 in (152.4 mm) long just under the rim (**Body length under rim**), sized for a roughly 6.25 in statue opening. The body is round (**Body side-to-side reduction** 0%) inside the oval rim (**Rim side-to-side reduction** 10%), leaving about 18 mm of ledge at the sides. Print **Fit test ring** (lip plus 1.3 in of wall) to check the fit first. The planting basket has a small rear wick channel, 14 mm wide and 11 mm deep, that follows the reservoir wall's taper all the way down. The reservoir holds approximately 228 mL at a 23 mm water depth, leaving an 8 mm air gap below the basket. Check the water level and top up through the rear channel. A wick can pass through the basket floor or run up the rear channel.
+
+Print the reservoir, reservoir floor cap, basket, basket floor cap, rim light mount, and two pulls in PETG. The reservoir prints as an open shell, rim down (**Reservoir upside down**), with no bridging or supports. Print the floor cap flat (**Reservoir floor cap**), with the plug facing up. The planting basket also prints upside down, deck on the bed, with its floor as a separate **Basket floor cap**. Print that cap flat, plug facing up. Its tabs fit into notches at the left and right ends of the basket. The drain and wick holes are in the cap, plus a ribbed drain slot that hugs the inside of the plug ring around the rear wick notch, where water collects when the planter sits tilted back. The cap's 4 mm plug fits inside the shell. Its two tabs fit into notches at both ends of the long axis. Glue the cap on with a waterproof adhesive or sealant before leak-testing.
+
+Glue the rim light mount to the flat rim ledge behind the basket, with its pad centered on the back of the rim. Keep the pad's inner edge clear of the basket deck so the basket still lifts out. Glue the rounded pulls onto opposite sides of the basket rim, rotating one pull 180 degrees. Dry-fit each part first and check the light's grip and load after the glue cures.
+
+Leak-test the reservoir away from the statue. Add water through the rear channel. At the default size, approximately 228 mL fills the empty reservoir to 23 mm depth. Check the level through the rear channel and adjust for any changes to dimensions.
+
+Pre-soak a 65 mm piece of 4 mm braided polyester self-watering cord. Thread about 32 mm through the center hole so the tail reaches the basin floor, and lay the upper end in contact with the potting mix. For manual watering, remove the wick and empty any runoff from the reservoir.
+
+ForgeCAD checked that a 6 mm cord clears the rear channel at its top and bottom, and checked the glue faces. Statue fit, glue strength, watertightness, water level, and the light's clip fit remain physical checks.
